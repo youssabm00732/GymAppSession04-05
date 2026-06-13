@@ -1,0 +1,15 @@
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\bin\Debug\net8.0\GymSystem.BLL.deps.json
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\bin\Debug\net8.0\GymSystem.BLL.dll
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\bin\Debug\net8.0\GymSystem.BLL.pdb
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\bin\Debug\net8.0\GymSystem.DAL.dll
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\bin\Debug\net8.0\GymSystem.DAL.pdb
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\GymSystem.BLL.csproj.AssemblyReference.cache
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\GymSystem.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\GymSystem.BLL.AssemblyInfoInputs.cache
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\GymSystem.BLL.AssemblyInfo.cs
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\GymSystem.BLL.csproj.CoreCompileInputs.cache
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\GymSyste.C77D1959.Up2Date
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\GymSystem.BLL.dll
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\refint\GymSystem.BLL.dll
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\GymSystem.BLL.pdb
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.BLL\obj\Debug\net8.0\ref\GymSystem.BLL.dll

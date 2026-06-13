@@ -1,0 +1,393 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MVCSession04.bundle.scp.css",
+      "PackagePath": "staticwebassets\\MVCSession04.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\css\\AuthStyle.css",
+      "PackagePath": "staticwebassets\\css\\AuthStyle.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\Ellipse 7.jpg",
+      "PackagePath": "staticwebassets\\images\\Ellipse 7.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\Theo Vance.jpg",
+      "PackagePath": "staticwebassets\\images\\Theo Vance.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\about p1.jpg",
+      "PackagePath": "staticwebassets\\images\\about p1.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\about p2.jpg",
+      "PackagePath": "staticwebassets\\images\\about p2.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\about p3.jpg",
+      "PackagePath": "staticwebassets\\images\\about p3.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\action dots.jpg",
+      "PackagePath": "staticwebassets\\images\\action dots.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\card-header.jpg",
+      "PackagePath": "staticwebassets\\images\\card-header.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\dumbbell.jpg",
+      "PackagePath": "staticwebassets\\images\\dumbbell.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\edit.jpg",
+      "PackagePath": "staticwebassets\\images\\edit.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\facebook-f.jpg",
+      "PackagePath": "staticwebassets\\images\\facebook-f.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\feature icon.jpg",
+      "PackagePath": "staticwebassets\\images\\feature icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\icon.jpg",
+      "PackagePath": "staticwebassets\\images\\icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\icon.svg",
+      "PackagePath": "staticwebassets\\images\\icon.svg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\info 1.jpg",
+      "PackagePath": "staticwebassets\\images\\info 1.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\line-md_phone-filled.jpg",
+      "PackagePath": "staticwebassets\\images\\line-md_phone-filled.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\logo.jpg",
+      "PackagePath": "staticwebassets\\images\\logo.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\mdi_whatsapp.jpg",
+      "PackagePath": "staticwebassets\\images\\mdi_whatsapp.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\message icon.jpg",
+      "PackagePath": "staticwebassets\\images\\message icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\phone icon.jpg",
+      "PackagePath": "staticwebassets\\images\\phone icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\search icon.jpg",
+      "PackagePath": "staticwebassets\\images\\search icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\star.svg",
+      "PackagePath": "staticwebassets\\images\\star.svg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\twitter.jpg",
+      "PackagePath": "staticwebassets\\images\\twitter.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\why us images.jpg",
+      "PackagePath": "staticwebassets\\images\\why us images.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\why us images.svg",
+      "PackagePath": "staticwebassets\\images\\why us images.svg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\workout 1.jpg",
+      "PackagePath": "staticwebassets\\images\\workout 1.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\workout 2.jpg",
+      "PackagePath": "staticwebassets\\images\\workout 2.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\workout 3.jpg",
+      "PackagePath": "staticwebassets\\images\\workout 3.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\images\\x-circle 1.jpg",
+      "PackagePath": "staticwebassets\\images\\x-circle 1.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\js\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\js\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session04\\MVCSession04\\MVCSession04\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MVCSession04.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MVCSession04.props",
+      "PackagePath": "build\\MVCSession04.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MVCSession04.props",
+      "PackagePath": "buildMultiTargeting\\MVCSession04.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MVCSession04.props",
+      "PackagePath": "buildTransitive\\MVCSession04.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,14 @@
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\bin\Debug\net8.0\GymSystem.DAL.deps.json
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\bin\Debug\net8.0\GymSystem.DAL.runtimeconfig.json
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\bin\Debug\net8.0\GymSystem.DAL.dll
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\bin\Debug\net8.0\GymSystem.DAL.pdb
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\GymSystem.DAL.csproj.AssemblyReference.cache
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\GymSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\GymSystem.DAL.AssemblyInfoInputs.cache
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\GymSystem.DAL.AssemblyInfo.cs
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\GymSystem.DAL.csproj.CoreCompileInputs.cache
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\GymSystem.DAL.dll
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\refint\GymSystem.DAL.dll
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\GymSystem.DAL.pdb
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\GymSystem.DAL.genruntimeconfig.cache
+D:\RouteTasks\MVC\Session04\MVCSession04\GymSystem.DAL\obj\Debug\net8.0\ref\GymSystem.DAL.dll

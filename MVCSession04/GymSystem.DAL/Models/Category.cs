@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace GymSystem.DAL.Models
+{
+    public class Category : BaseEntity
+    {
+        public string CategoryName { get; set; } = null!;
+
+        #region Navigational Property
+        // 1 category has M sessions 
+        public ICollection<Session> sessions { get; set; } = new HashSet<Session>();
+        #endregion
+    }
+}
